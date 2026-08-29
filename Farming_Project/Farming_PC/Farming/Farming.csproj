@@ -1,0 +1,219 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{57145BAF-5F10-4E5A-8329-27432DF9F11A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Farming</RootNamespace>
+    <AssemblyName>Farming</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MySql.Data, Version=6.9.5.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ACTControl.cs" />
+    <Compile Include="buffering.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="buffering.Designer.cs">
+      <DependentUpon>buffering.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ClassConst.cs" />
+    <Compile Include="ClassData.cs" />
+    <Compile Include="DateTimer.cs" />
+    <Compile Include="DBControl.cs" />
+    <Compile Include="FarmForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FarmForm.Designer.cs">
+      <DependentUpon>FarmForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="KmaDataForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="KmaDataForm.designer.cs">
+      <DependentUpon>KmaDataForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="position.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="position.Designer.cs">
+      <DependentUpon>position.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SensorControl.cs" />
+    <Compile Include="SensorSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SensorSet.Designer.cs">
+      <DependentUpon>SensorSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SensorState.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SensorState.Designer.cs">
+      <DependentUpon>SensorState.cs</DependentUpon>
+    </Compile>
+    <Compile Include="structDefine.cs" />
+    <Compile Include="TCPControl.cs" />
+    <Compile Include="WeatherExp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WeatherExp.Designer.cs">
+      <DependentUpon>WeatherExp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WeatherFrom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WeatherFrom.Designer.cs">
+      <DependentUpon>WeatherFrom.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="buffering.resx">
+      <DependentUpon>buffering.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FarmForm.resx">
+      <DependentUpon>FarmForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="KmaDataForm.resx">
+      <DependentUpon>KmaDataForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="position.resx">
+      <DependentUpon>position.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="SensorSet.resx">
+      <DependentUpon>SensorSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SensorState.resx">
+      <DependentUpon>SensorState.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WeatherExp.resx">
+      <DependentUpon>WeatherExp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WeatherFrom.resx">
+      <DependentUpon>WeatherFrom.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\bg3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\weather1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\weather2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\button1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\bg4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\btn_In.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\btn_Out.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\weather_bg.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\bg_Weather.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\weather_bg_Main.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\outSensor_bg_Main.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\bg_Weather2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\Sensor_bg.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\Control_bg_.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\bg5.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\bg6.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\position_bgjpg.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\bg7.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\bg8.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

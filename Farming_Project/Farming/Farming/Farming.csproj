@@ -1,0 +1,426 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{57145BAF-5F10-4E5A-8329-27432DF9F11A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Farming</RootNamespace>
+    <AssemblyName>Farming</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MySql.Data, Version=6.9.5.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ACTControl.cs" />
+    <Compile Include="ClassConst.cs" />
+    <Compile Include="ClassData.cs" />
+    <Compile Include="DataCheck.cs" />
+    <Compile Include="DateTimer.cs" />
+    <Compile Include="DBControl.cs" />
+    <Compile Include="FarmForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FarmForm.Designer.cs">
+      <DependentUpon>FarmForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="KmaDataForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="KmaDataForm.designer.cs">
+      <DependentUpon>KmaDataForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MsgPopup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MsgPopup.Designer.cs">
+      <DependentUpon>MsgPopup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NodeDelete.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NodeDelete.Designer.cs">
+      <DependentUpon>NodeDelete.cs</DependentUpon>
+    </Compile>
+    <Compile Include="position.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="position.Designer.cs">
+      <DependentUpon>position.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SensorControl.cs" />
+    <Compile Include="SensorSet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SensorSet.Designer.cs">
+      <DependentUpon>SensorSet.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SensorState.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SensorState.Designer.cs">
+      <DependentUpon>SensorState.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ServerOpen.cs" />
+    <Compile Include="structDefine.cs" />
+    <Compile Include="TCPControl.cs" />
+    <Compile Include="TCPControlCnode.cs" />
+    <Compile Include="TCPControlOnode.cs" />
+    <Compile Include="TCPServer.cs" />
+    <Compile Include="WeatherExp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WeatherExp.Designer.cs">
+      <DependentUpon>WeatherExp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WeatherFrom.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WeatherFrom.Designer.cs">
+      <DependentUpon>WeatherFrom.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="FarmForm.resx">
+      <DependentUpon>FarmForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="KmaDataForm.resx">
+      <DependentUpon>KmaDataForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MsgPopup.resx">
+      <DependentUpon>MsgPopup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NodeDelete.resx">
+      <DependentUpon>NodeDelete.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="position.resx">
+      <DependentUpon>position.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="SensorSet.resx">
+      <DependentUpon>SensorSet.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SensorState.resx">
+      <DependentUpon>SensorState.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WeatherExp.resx">
+      <DependentUpon>WeatherExp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WeatherFrom.resx">
+      <DependentUpon>WeatherFrom.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\bg3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\weather1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\weather2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\button1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\bg4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\btn_In.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\btn_Out.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\weather_bg.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\bg_Weather.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\weather_bg_Main.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\outSensor_bg_Main.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\bg_Weather2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\Sensor_bg.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\Control_bg_.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\bg5.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\bg6.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\position_bgjpg.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\bg7.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\장치등록_좌표01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\체크.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\등록_장치정보_사이드바.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\신규등록_센서노드세부정보.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\신규등록_센서정보_타이틀.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\장치등록_좌표.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\신규등록_센서노드선택창.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\신규등록_사이드바.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\이력조회_03.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\이력조회_02.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\이력조회_01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\통계_사이드바_세부항목.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\관리장치_좌표01.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\운영정보_바탕화면_경고.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\운영정보_바탕화면_멈춤.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\운영정보_바탕화면_알람.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\운영정보_바탕화면_동작.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\운영정보_좌표_01.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\운영정보_좌표.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\등록_장치관리일정_선택l.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\등록_장치관리일정_선택m.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\등록_장치관리일정_선택s.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\등록_장치관리일정_팝업.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\신규등록_센서노드_번호등록.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\신규등록_센서노드_번호선택.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\신규등록_센서노드선택창_상단선택1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\신규등록_센서노드선택창_상단선택.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\신규등록_센서노드선택_번호2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\신규등록_센서노드선택_번호1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\신규등록_센서노드선택_번호.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\신규등록_센서장치선택.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\통계_그래프_세부항목리스트.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\통계_그래프_보기_창.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\통계_그래프_팝업_일정선택.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\통계_그래프_팝업.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\센서정보_리스트_small_선택.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\장치정보_알람내역.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\장치정보_제어하기_선택.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\장치정보_제어하기.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\장치정보_다이얼패드_확인.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\장치정보_다이얼패드_선택.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\장치정보_다이얼패드.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\장치정보_리스트.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\장치정보_아이콘선책_정보창.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\장치정보_사이드바.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\알람내역_체크.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\센서정보_리스트 선택.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\센서정보_side_bar.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\예측버튼_down03.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\예측버튼_down02.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\예측버튼_down01.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\기상정보보기.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\기상청.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\운영정보_side_bar.PNG" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\관리장치_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\장치등록_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\이력조회_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\운영정보_down.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\down_bar_01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\up_bar_01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\신규등록_센서노드선택_번호3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\background.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\통계_선택리스트.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\신규등록_장치선택.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\운영정보_바탕화면_상태.PNG" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

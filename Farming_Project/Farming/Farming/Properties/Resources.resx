@@ -1,0 +1,370 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="bg3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\bg3.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bg4" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\bg4.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bg_Weather" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\bg_Weather.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bg_Weather2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\bg_Weather2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="btn_In" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\btn_In.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="btn_Out" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\btn_Out.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="button1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\button1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Control_bg_" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\Control_bg_.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="outSensor_bg_Main" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\outSensor_bg_Main.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Sensor_bg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\Sensor_bg.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="weather1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\weather1.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="weather2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\weather2.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="weather_bg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\weather_bg.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="weather_bg_Main" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\weather_bg_Main.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bg5" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\bg5.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bg6" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\bg6.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="position_bgjpg" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\position_bgjpg.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="bg7" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\bg7.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="down_bar_01" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\down_bar_01.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="up_bar_01" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\up_bar_01.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="관리장치_down" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\관리장치_down.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="관리장치_좌표01" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\관리장치_좌표01.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="기상정보보기" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\기상정보보기.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="기상청" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\기상청.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="등록_장치관리일정_선택l" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\등록_장치관리일정_선택l.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="등록_장치관리일정_선택m" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\등록_장치관리일정_선택m.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="등록_장치관리일정_선택s" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\등록_장치관리일정_선택s.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="등록_장치관리일정_팝업" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\등록_장치관리일정_팝업.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="등록_장치정보_사이드바" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\등록_장치정보_사이드바.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="센서정보_side_bar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\센서정보_side_bar.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="센서정보_리스트_small_선택" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\센서정보_리스트_small_선택.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="센서정보_리스트_선택" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\센서정보_리스트 선택.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="신규등록_사이드바" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\신규등록_사이드바.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="신규등록_센서노드_번호등록" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\신규등록_센서노드_번호등록.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="신규등록_센서노드_번호선택" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\신규등록_센서노드_번호선택.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="신규등록_센서노드선택_번호" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\신규등록_센서노드선택_번호.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="신규등록_센서노드선택_번호1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\신규등록_센서노드선택_번호1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="신규등록_센서노드선택_번호2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\신규등록_센서노드선택_번호2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="신규등록_센서노드선택창" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\신규등록_센서노드선택창.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="신규등록_센서노드선택창_상단선택" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\신규등록_센서노드선택창_상단선택.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="신규등록_센서노드선택창_상단선택1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\신규등록_센서노드선택창_상단선택1.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="신규등록_센서노드세부정보" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\신규등록_센서노드세부정보.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="신규등록_센서장치선택" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\신규등록_센서장치선택.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="신규등록_센서정보_타이틀" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\신규등록_센서정보_타이틀.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="알람내역_체크" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\알람내역_체크.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="예측버튼_down01" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\예측버튼_down01.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="예측버튼_down02" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\예측버튼_down02.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="예측버튼_down03" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\예측버튼_down03.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="운영정보_down" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\운영정보_down.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="운영정보_side_bar" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\운영정보_side_bar.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="운영정보_바탕화면_경고" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\운영정보_바탕화면_경고.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="운영정보_바탕화면_동작" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\운영정보_바탕화면_동작.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="운영정보_바탕화면_멈춤" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\운영정보_바탕화면_멈춤.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="운영정보_바탕화면_알람" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\운영정보_바탕화면_알람.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="운영정보_좌표" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\운영정보_좌표.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="운영정보_좌표_01" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\운영정보_좌표_01.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="이력조회_01" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\이력조회_01.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="이력조회_02" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\이력조회_02.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="이력조회_03" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\이력조회_03.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="이력조회_down" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\이력조회_down.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="장치등록_down" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\장치등록_down.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="장치등록_좌표" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\장치등록_좌표.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="장치등록_좌표01" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\장치등록_좌표01.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="장치정보_다이얼패드" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\장치정보_다이얼패드.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="장치정보_다이얼패드_선택" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\장치정보_다이얼패드_선택.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="장치정보_다이얼패드_확인" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\장치정보_다이얼패드_확인.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="장치정보_리스트" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\장치정보_리스트.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="장치정보_사이드바" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\장치정보_사이드바.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="장치정보_아이콘선책_정보창" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\장치정보_아이콘선책_정보창.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="장치정보_알람내역" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\장치정보_알람내역.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="장치정보_제어하기" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\장치정보_제어하기.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="장치정보_제어하기_선택" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\장치정보_제어하기_선택.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="체크" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\체크.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="통계_그래프_보기_창" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\통계_그래프_보기_창.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="통계_그래프_세부항목리스트" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\통계_그래프_세부항목리스트.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="통계_그래프_팝업" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\통계_그래프_팝업.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="통계_그래프_팝업_일정선택" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\통계_그래프_팝업_일정선택.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="통계_사이드바_세부항목" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\통계_사이드바_세부항목.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="신규등록_센서노드선택_번호3" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\신규등록_센서노드선택_번호3.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="background" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\background.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="통계_선택리스트" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\통계_선택리스트.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="신규등록_장치선택" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\신규등록_장치선택.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="운영정보_바탕화면_상태" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\image\운영정보_바탕화면_상태.PNG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+</root>

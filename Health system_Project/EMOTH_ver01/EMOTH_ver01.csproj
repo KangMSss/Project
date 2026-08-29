@@ -1,0 +1,685 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{0B59CDE2-C2E5-4B4E-A752-B502A49E7E0A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>EMOTH_ver01</RootNamespace>
+    <AssemblyName>EMOTH_ver01</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MySql.Data, Version=6.9.5.0, Culture=neutral, PublicKeyToken=c5687fc88969c44d, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Buffer_Panel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="ClassCont.cs" />
+    <Compile Include="ClassMysql.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoadingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoadingForm.Designer.cs">
+      <DependentUpon>LoadingForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoadingForm.resx">
+      <DependentUpon>LoadingForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\back.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\back_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_01_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_01_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_02_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_02_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_03_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_03_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_04_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_04_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_05_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_05_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_06_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_06_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_07_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_07_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_08_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_08_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_09_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_09_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_10_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_10_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_11_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_11_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_12_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_12_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_13_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_13_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_14_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_14_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_15_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_15_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_16_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_16_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_17_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_17_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_18_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_18_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_19_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_19_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_20_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_20_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_21_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_21_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_22_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_22_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_23_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_23_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_24_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_24_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_25_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_25_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_26_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_26_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_27_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_27_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_28_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_28_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_29_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\exe_motion_29_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\header.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\left.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\list_mage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\loading.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\log_out.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\log_out_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\login.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\login_button1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\login_button1_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\login_button2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\login_button2_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\main_image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\main_image_button1_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\main_image_button2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\main_image_button2_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\main_mage_button1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_back.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_back_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_background_01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_background_02.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_background_03.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_background_04.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_background_05.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_background_06.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_background_07.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_for.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_for_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_sec_01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_sec_01_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_sec_02.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_sec_02_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_sec_03.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_sec_03_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_select_no.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_select1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_select1_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_select2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_select2_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_select3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_select3_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_square.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_square_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_thr.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn_thr_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn01_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn02.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn02_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn03.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_btn03_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_ex12345.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_exe_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_exe_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_exe_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_exe_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_forgto_01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_graphic_01.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_header.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_idpassword.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_loading.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_login.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_login_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_loginonmobile.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_loginonmobile_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_logo_02.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_logout.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_logout_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_minus.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_minus_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_myinformation.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_myinformation_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_next_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_next_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_next_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_next_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_next_sel_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_next_sel_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_next_sel_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_next_sel_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_next1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_plus.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_plus_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_select_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_select_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_select_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_select_btn1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_select_btn2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_select_btn3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_skip.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_skip_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_square.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_square_off.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_square_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_square_sel.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_square_sel_on.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_testsw.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\n_titles.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\play_image.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\play_image_button1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\play_image_button1_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\play_image_button2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\play_image_button2_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\play_image_button3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\play_image_button3_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\playimage_minus.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\playimage_minus_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\playimage_plus.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\playimage_plus_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\settingimage.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\settingimage_button1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\settingimage_button1_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\settingimage_button2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\settingimage_button2_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\settingimage_button3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\settingimage_button3_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\settingimage_minus.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\settingimage_minus_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\settingimage_plus.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\settingimage_plus_press.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\user_info.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Service References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="AxWMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>aximp</WrapperTool>
+      <Isolated>False</Isolated>
+    </COMReference>
+    <COMReference Include="WMPLib">
+      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="image\1_page.png" />
+    <None Include="image\2_page.png" />
+    <None Include="image\3_page.png" />
+    <None Include="image\4_page.png" />
+    <None Include="image\5_page.png" />
+    <None Include="image\6_page.png" />
+    <None Include="image\7_page.png" />
+    <None Include="image\8_page.png" />
+    <None Include="image\9_page.png" />
+    <None Include="image\10_page.png" />
+    <None Include="image\11_page.png" />
+    <Content Include="image\loading_gif.gif" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

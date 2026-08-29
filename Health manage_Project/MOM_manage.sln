@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MOM_manage", "MOM_manage\MOM_manage.csproj", "{6AAF5BB4-2908-4BFF-95E1-49CDC6383D21}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x86 = Debug|x86
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6AAF5BB4-2908-4BFF-95E1-49CDC6383D21}.Debug|x86.ActiveCfg = Debug|x86
+		{6AAF5BB4-2908-4BFF-95E1-49CDC6383D21}.Debug|x86.Build.0 = Debug|x86
+		{6AAF5BB4-2908-4BFF-95E1-49CDC6383D21}.Release|x86.ActiveCfg = Release|x86
+		{6AAF5BB4-2908-4BFF-95E1-49CDC6383D21}.Release|x86.Build.0 = Release|x86
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
